@@ -1,0 +1,6 @@
+<div *ngFor="let task of tasks" class="task">
+      <mat-checkbox [checked]="task.completed" (change)="toggleTask.emit(task.id)">
+        {{ task.title }}
+      </mat-checkbox>
+      <mat-icon class="delete" (click)="deleteTask.emit(task.id)">delete</mat-icon>
+</div>

@@ -1,0 +1,6 @@
+<form (ngSubmit)="submitTask()">
+      <mat-form-field class="w-full">
+        <input matInput placeholder="New Task" [(ngModel)]="taskTitle" name="task">
+      </mat-form-field>
+      <button mat-raised-button color="primary" type="submit">Add</button>
+</form>
